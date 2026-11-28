@@ -668,9 +668,9 @@
   resolved "https://registry.yarnpkg.com/@rollup/rollup-win32-x64-msvc/-/rollup-win32-x64-msvc-4.63.5.tgz#66e1eb4e47e993314699bfd03eaa54e36790e8d9"
   integrity sha512-ypfC34F3RKXvCXBglGqGMsUSMKlgwd1HX9AOAlx9RoZZ6GaI42YHVeKpzg3JG+wpBUJYTG+NNZhqbDWL8tBZkw==
 
-"@roqueos-apps/app-sdk@github:roqueos-apps/app-sdk#v0.1.0":
-  version "0.1.0"
-  resolved "https://codeload.github.com/roqueos-apps/app-sdk/tar.gz/340055c986ad31c835449c8e4c17786b56cc412f"
+"@roqueos-apps/app-sdk@github:roqueos-apps/app-sdk#v0.4.0":
+  version "0.4.0"
+  resolved "https://codeload.github.com/roqueos-apps/app-sdk/tar.gz/4c014e9993f7bedabf0b40eeb8d4d3dfe69ca177"
 
 "@types/chai@^5.2.2":
   version "5.2.3"

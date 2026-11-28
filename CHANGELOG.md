@@ -3,6 +3,13 @@
 O formato segue o [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/), e o projeto
 usa [versionamento semântico](https://semver.org/lang/pt-BR/).
 
+## 0.2.3 (28/11/2026)
+
+### Mudado
+
+- O `app-sdk` sobe para a 0.4.0, que traz `sistema.tela` (celular ou mesa, ponteiro e área
+  segura) e `sistema.atalhos` como capacidades opcionais.
+
 ## 0.2.2 (26/11/2026)
 
 ### Acessibilidade
