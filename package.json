@@ -1,6 +1,6 @@
 {
   "name": "@roqueos-apps/calculadora",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "private": true,
   "description": "A calculadora científica do RoqueOS: precedência, potência, raiz, trigonometria, logaritmos, memória e histórico, nos dez idiomas do sistema.",
   "license": "MIT",
@@ -37,7 +37,7 @@
     "verificar": "yarn lint && yarn format:check && yarn test && yarn app:check"
   },
   "dependencies": {
-    "@roqueos-apps/app-sdk": "github:roqueos-apps/app-sdk#v0.1.0"
+    "@roqueos-apps/app-sdk": "github:roqueos-apps/app-sdk#v0.4.0"
   },
   "peerDependencies": {
     "vue": "^3.5.0"
