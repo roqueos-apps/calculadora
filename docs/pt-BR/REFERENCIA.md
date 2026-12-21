@@ -20,16 +20,17 @@ _[English](../REFERENCE.md) | Português_
 Todos estão no `scripts` do [package.json](../../package.json). O gerenciador é o Yarn 1
 (`packageManager: yarn@1.22.22`); o gancho do kit recusa `npm` e `npx` neste repositório.
 
-| Comando                         | O que faz                                                                                        | Exemplo                                         |
-| ------------------------------- | ------------------------------------------------------------------------------------------------ | ----------------------------------------------- |
-| `yarn install --ignore-scripts` | instala exatamente o lockfile, sem rodar script de install (o CI acrescenta `--frozen-lockfile`) | a primeira coisa depois do clone                |
-| `yarn dev`                      | `vite`: a calculadora numa janela falsa do RoqueOS, em `http://localhost:5173/` por padrão       | `yarn dev`, depois `?idioma=ja-JP` ou `?leve=1` |
-| `yarn test`                     | `vitest run`: todo `test/**/*.spec.js` com jsdom                                                 | `yarn test test/motor.spec.js`                  |
-| `yarn lint`                     | `eslint .` com o [eslint.config.js](../../eslint.config.js)                                      | `yarn lint`                                     |
-| `yarn format`                   | `prettier --write .`                                                                             | antes do commit                                 |
-| `yarn format:check`             | `prettier --check .`, inclusive o Markdown                                                       | parte do gate                                   |
-| `yarn app:check`                | o `app check` do SDK: o repositório contra o contrato do RoqueOS                                 | `yarn app:check`                                |
-| `yarn verificar`                | `yarn lint && yarn format:check && yarn test && yarn app:check`: o gate                          | antes de todo push e PR                         |
+| Comando                         | O que faz                                                                                                                                                                                                      | Exemplo                                         |
+| ------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------- |
+| `yarn install --ignore-scripts` | instala exatamente o lockfile, sem rodar script de install (o CI acrescenta `--frozen-lockfile`)                                                                                                               | a primeira coisa depois do clone                |
+| `yarn dev`                      | `vite`: a calculadora numa janela falsa do RoqueOS, em `http://localhost:5173/` por padrão                                                                                                                     | `yarn dev`, depois `?idioma=ja-JP` ou `?leve=1` |
+| `yarn test`                     | `vitest run`: todo `test/**/*.spec.js` com jsdom                                                                                                                                                               | `yarn test test/motor.spec.js`                  |
+| `yarn lint`                     | `eslint .` com o [eslint.config.js](../../eslint.config.js)                                                                                                                                                    | `yarn lint`                                     |
+| `yarn format`                   | `prettier --write .`                                                                                                                                                                                           | antes do commit                                 |
+| `yarn format:check`             | `prettier --check .`, inclusive o Markdown                                                                                                                                                                     | parte do gate                                   |
+| `yarn app:check`                | o `app check` do SDK: o repositório contra o contrato do RoqueOS                                                                                                                                               | `yarn app:check`                                |
+| `yarn e2e`                      | `scripts/e2e.mjs` (cópia do e2e do jogo-sdk): o app no Chromium sem janela, desktop e celular; reprova erro de página ou console, 4xx da própria origem, nada montado ou tela vazia; fotos em `artifacts/e2e/` | `yarn e2e`                                      |
+| `yarn verificar`                | `yarn lint && yarn format:check && yarn test && yarn app:check && yarn e2e`: o gate                                                                                                                            | antes de todo push e PR                         |
 
 ## Scripts
 

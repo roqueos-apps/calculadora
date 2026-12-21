@@ -71,7 +71,7 @@ parameters help while developing:
 yarn verificar
 ```
 
-It runs, in order, `yarn lint`, `yarn format:check`, `yarn test` and `yarn app:check`, the same
+It runs, in order, `yarn lint`, `yarn format:check`, `yarn test`, `yarn app:check` and `yarn e2e`, the same
 command CI runs ([.github/workflows/ci.yml](../.github/workflows/ci.yml)). Measured on
 18/11/2026: 8 test files and 75 tests passed, and the `app check` ended with
 `ok, o repo cumpre o contrato.` (the SDK prints in Portuguese, and this document quotes it as

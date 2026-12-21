@@ -71,7 +71,7 @@ enquanto se desenvolve:
 yarn verificar
 ```
 
-Ele roda, na ordem, `yarn lint`, `yarn format:check`, `yarn test` e `yarn app:check`, o mesmo
+Ele roda, na ordem, `yarn lint`, `yarn format:check`, `yarn test`, `yarn app:check` e `yarn e2e`, o mesmo
 comando do CI ([.github/workflows/ci.yml](../../.github/workflows/ci.yml)). Medido em 18/11/2026:
 8 arquivos de teste e 75 testes passaram, e o `app check` terminou com
 `ok, o repo cumpre o contrato.` (o SDK imprime em português, e este documento cita como sai).
